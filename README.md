@@ -33,8 +33,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=carolinamsc&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=carolinamsc&layout=compact&langs_count=7&theme=dracula" alt="Top Languages"/>
+  <img height="170" src="https://raw.githubusercontent.com/carolinamsc/carolinamsc/output/stats.svg" alt="GitHub Stats"/>
+  <img height="170" src="https://raw.githubusercontent.com/carolinamsc/carolinamsc/output/top-langs.svg" alt="Top Languages"/>
 </div>
 
 ---
